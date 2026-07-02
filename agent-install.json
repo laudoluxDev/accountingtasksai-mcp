@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "product_id": "accounting",
+  "product_name": "AccountingTasksAI",
+  "official_domain": "accountingtasksai.com",
+  "official_github_repo": "https://github.com/laudoluxDev/accountingtasksai-mcp",
+  "official_package": "@tasksai/install",
+  "installer": {
+    "preferred": "npx",
+    "npx": {
+      "command": "npx",
+      "args": [
+        "@tasksai/install",
+        "accounting",
+        "--source",
+        "https://github.com/laudoluxDev/accountingtasksai-mcp"
+      ],
+      "requires": [
+        "node",
+        "npm",
+        "npx"
+      ]
+    }
+  },
+  "supported_clients": [
+    "claude_desktop",
+    "cursor",
+    "windsurf",
+    "codex"
+  ],
+  "auth": {
+    "method": "browser_device_flow",
+    "connect_url": "https://accountingtasksai.com/connect",
+    "fallback": "license_key"
+  },
+  "security": {
+    "require_domain_verification": true,
+    "require_repo_verification": true,
+    "disallow_arbitrary_manifest_commands": true,
+    "native_installer_user_approval_required": true
+  },
+  "health_check": {
+    "command": "npx",
+    "args": [
+      "@tasksai/install",
+      "accounting",
+      "doctor"
+    ]
+  },
+  "uninstall": {
+    "command": "npx",
+    "args": [
+      "@tasksai/install",
+      "accounting",
+      "uninstall"
+    ]
+  },
+  "support": {
+    "url": "https://accountingtasksai.com/support",
+    "email": "support@accountingtasksai.com"
+  }
+}
