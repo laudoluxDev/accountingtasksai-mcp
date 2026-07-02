@@ -1,0 +1,11 @@
+{
+  "product_id": "accounting",
+  "display_name": "AccountingTasksAI",
+  "tool_prefix": "accountingtasksai",
+  "api_base_url": "https://api.lawtasksai.com",
+  "website_url": "https://accountingtasksai.com",
+  "billing_url": "https://accountingtasksai.com/buy-credits.html",
+  "support_email": "support@accountingtasksai.com",
+  "privacy_summary": "AccountingTasksAI servers handle authentication, credits, catalog/search metadata, and licensed skill delivery. AccountingTasksAI does not process the user's task content. The user's chosen AI assistant or LLM performs the task work according to that provider's privacy terms.",
+  "first_prompt": "Check my AccountingTasksAI credit balance."
+}
