@@ -3,7 +3,7 @@
   "product_id": "accounting",
   "product_name": "AccountingTasksAI",
   "official_domain": "accountingtasksai.com",
-  "official_github_repo": "https://github.com/laudoluxDev/accountingtasksai-mcp",
+  "official_github_repo": "https://github.com/TasksAI-Official/accountingtasksai-mcp",
   "official_package": "@tasksai/install",
   "installer": {
     "preferred": "npx",
@@ -13,7 +13,7 @@
         "@tasksai/install",
         "accounting",
         "--source",
-        "https://github.com/laudoluxDev/accountingtasksai-mcp"
+        "https://github.com/TasksAI-Official/accountingtasksai-mcp"
       ],
       "requires": [
         "node",
